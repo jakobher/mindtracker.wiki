@@ -80,7 +80,7 @@ Testade med några kurskamrater som gav feedback på användarvänligheten. Hjä
 
 ## Kända problem och förbättringsområden
 
-## Användarupplevelse
+### Användarupplevelse
 - Framstegsspårningen visar missvisande "försämring" när användaren går över till svårare övningar, eftersom genomsnittet höjs av de nya utmaningarna
 - Lösning: Separata diagram per svårighetsgrad (1-4, 5-7, 8-10) för att visa progression inom varje nivå
 - Detta skulle ge en tydligare bild av både färdighetsbyggande och modbyggande
